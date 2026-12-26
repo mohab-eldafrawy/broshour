@@ -461,26 +461,30 @@ function hooks(u, c, seed) {
 
 function factsLines(u, c) {
   const L = [];
-  if (u.area) L.push('📐 المساحة: ' + u.area + ' م²');
-  if (u.beds) L.push('🛏 غرف النوم: ' + u.beds);
-  if (u.baths) L.push('🚿 الحمامات: ' + u.baths);
-  if (u.floor) L.push('🏢 الدور: ' + u.floor);
-  if (u.finish) L.push('✨ التشطيب: ' + u.finish);
-  if (u.project || u.zone || u.city) L.push('📍 الموقع: ' + placeOf(u));
-  if (u.delivery) L.push('🔑 الاستلام: ' + u.delivery);
+  const R = '\u200F';
+  if (u.area) L.push(R + '📐 المساحة: ' + u.area + ' م²');
+  if (u.beds) L.push(R + '🛏 غرف النوم: ' + u.beds);
+  if (u.baths) L.push(R + '🚿 الحمامات: ' + u.baths);
+  if (u.floor) L.push(R + '🏢 الدور: ' + u.floor);
+  if (u.finish) L.push(R + '✨ التشطيب: ' + u.finish);
+  if (u.project || u.zone || u.city) L.push(R + '📍 الموقع: ' + placeOf(u));
+  if (u.delivery) L.push(R + '🔑 الاستلام: ' + u.delivery);
   return L;
 }
 
 function moneyLines(u, c) {
   const L = [];
   if (u.cash) L.push('💰 السعر كاش: ' + money(u.cash) + ' جنيه');
-  if (u.inst > 0 && u.inst !== u.cash) L.push('أو ' + money(u.inst) + ' جنيه بالتقسيط');
+  if (u.inst > 0 && u.inst !== u.cash) L.push('أو ' + money(u.inst) + ' جنيه إجمالي بالتقسيط');
   if (c.hasPlan) {
-    L.push('المقدم: ' + money(c.dpAmount) + ' جنيه (' + trimPct(c.dpPct) + '%)');
+    L.push('المقدم: ' + money(c.dpAmount) + ' جنيه (' + pctText(c.dpPct) + ')');
     L.push('الباقي: ' + money(c.remaining) + ' جنيه على ' + u.years + ' سنين');
     L.push('القسط: ' + money(c.perInst) + ' جنيه كل ' + (FREQ_WORD[u.freq] || '٣ شهور') + ' — يعني ' + money(c.perMonth) + ' جنيه في الشهر بالمتوسط');
   }
   return L;
+}
+function pctText(p) {
+  return '\u200E' + trimPct(p) + '%\u200E';
 }
 function trimPct(p) {
   const n = Math.round(p * 10) / 10;
@@ -490,7 +494,7 @@ function trimPct(p) {
 function featuresSentence(u, c, seed) {
   if (!u.features.length) return '';
   const intros = ['من أهم مميزاتها:', 'الوحدة فيها كمان:', 'ميزات تستاهل الذكر:'];
-  return pick(intros, seed, 2) + '\n' + u.features.map(f => '• ' + f).join('\n');
+  return pick(intros, seed, 2) + '\n' + u.features.map(f => '\u200F• ' + f).join('\n');
 }
 
 function ctaLines(u, c, seed) {
@@ -554,10 +558,10 @@ function buildWA(u, c, seed) {
   if (u.area) facts.push(u.area + ' م²');
   if (u.floor) facts.push('دور ' + u.floor);
   if (u.finish) facts.push(u.finish);
-  if (facts.length) L.push('• ' + facts.join(' • '));
+  if (facts.length) L.push('\u200F'+ '• ' + facts.join(' • '));
   if (u.delivery) L.push('🔑 الاستلام: ' + u.delivery);
   if (u.cash) L.push('💰 كاش: ' + money(u.cash) + ' جنيه');
-  if (c.hasPlan) L.push('📄 مقدم ' + money(c.dpAmount) + ' (' + trimPct(c.dpPct) + '%) والباقي على ' + u.years + ' سنين — قسط ' + money(c.perInst) + ' جنيه كل ' + (FREQ_WORD[u.freq] || '٣ شهور'));
+  if (c.hasPlan) L.push('📄 مقدم ' + money(c.dpAmount) + ' (' + pctText(c.dpPct) + ') والباقي على ' + u.years + ' سنين — قسط ' + money(c.perInst) + ' جنيه كل ' + (FREQ_WORD[u.freq] || '٣ شهور'));
   if (u.features.length) L.push('✅ ' + u.features.slice(0, 5).join(' • '));
   if (u.extra) L.push(u.extra);
   L.push('');
@@ -576,13 +580,13 @@ function buildShort(u, c, seed) {
   if (u.area) facts.push(u.area + ' م²');
   if (u.floor) facts.push('دور ' + u.floor);
   if (u.finish) facts.push(u.finish);
-  if (facts.length) L.push('• ' + facts.join(' • '));
-  if (u.features.length) L.push('• ' + u.features.join(' • '));
-  if (u.delivery) L.push('• الاستلام: ' + u.delivery);
-  if (u.cash) L.push('• السعر كاش: ' + money(u.cash) + ' جنيه');
-  if (c.hasPlan) L.push('• تقسيط: مقدم ' + money(c.dpAmount) + ' (' + trimPct(c.dpPct) + '%) — الباقي ' + money(c.remaining) + ' على ' + u.years + ' سنين — القسط ' + money(c.perInst) + ' جنيه كل ' + (FREQ_WORD[u.freq] || '٣ شهور'));
-  if (u.extra) L.push('• ' + u.extra);
-  if (u.phone) L.push('• للتواصل: ' + u.phone);
+  if (facts.length) L.push('\u200F'+ '• ' + facts.join(' • '));
+  if (u.features.length) L.push('\u200F'+ '• ' + u.features.join(' • '));
+  if (u.delivery) L.push('\u200F'+ '• الاستلام: ' + u.delivery);
+  if (u.cash) L.push('\u200F'+ '• السعر كاش: ' + money(u.cash) + ' جنيه');
+  if (c.hasPlan) L.push('\u200F• تقسيط: مقدم ' + money(c.dpAmount) + ' (' + pctText(c.dpPct) + ') — الباقي ' + money(c.remaining) + ' على ' + u.years + ' سنين — القسط ' + money(c.perInst) + ' جنيه كل ' + (FREQ_WORD[u.freq] || '٣ شهور'));
+  if (u.extra) L.push('\u200F'+ '• ' + u.extra);
+  if (u.phone) L.push('\u200F'+ '• للتواصل: ' + u.phone);
   if (u.agent) L.push(u.agent);
   return L.join('\n');
 }
@@ -639,7 +643,7 @@ function generate(u, seed) {
   function summary(u, c) {
     const rows = [];
     if (c.hasPlan) {
-      rows.push(['المقدم', money(c.dpAmount) + ' جنيه (' + trimPct(c.dpPct) + '%)']);
+      rows.push(['المقدم', money(c.dpAmount) + ' جنيه (' + pctText(c.dpPct) + ')']);
       rows.push(['الباقي', money(c.remaining) + ' جنيه']);
       rows.push(['القسط', money(c.perInst) + ' جنيه / ' + (FREQ_WORD[u.freq] || '٣ شهور')]);
       rows.push(['المتوسط الشهري', money(c.perMonth) + ' جنيه']);
@@ -864,7 +868,7 @@ function generate(u, seed) {
     if (u.floor) facts.push(['الدور', u.floor]);
     if (u.finish) facts.push(['التشطيب', u.finish]);
     if (u.delivery) facts.push(['الاستلام', u.delivery]);
-    if (u.features.length) facts.push(['ميزة', u.features[0]]);
+
 
     if (facts.length) {
       const perRow = Math.min(3, facts.length);
@@ -920,7 +924,7 @@ function generate(u, seed) {
     if (c.hasPlan) {
       ctx.fillStyle = '#ffffff';
       ctx.font = '700 34px Cairo, sans-serif';
-      const line2 = 'مقدم ' + money(c.dpAmount) + ' (' + trimPct(c.dpPct) + '%)  •  ' +
+      const line2 = 'مقدم ' + money(c.dpAmount) + ' (' + pctText(c.dpPct) + ')  •  ' +
         'قسط ' + money(c.perInst) + ' كل ' + (FREQ_WORD[u.freq] || '٣ شهور');
       const l2 = wrapLines(ctx, line2, innerW - 68).slice(0, 2);
       l2.forEach(l => { ctx.fillText(l, W - M - 34, py + 16); py += 46; });
