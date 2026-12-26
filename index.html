@@ -1,0 +1,1005 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>بروشور — إعلان وحدتك جاهز في ٣٠ ثانية</title>
+<meta name="description" content="أداة مجانية لوكلاء العقارات في مصر: تدخل بيانات الوحدة، تطلعلك إعلان عربي منسق جاهز للنشر على فيسبوك وواتساب، وكارت صورة تحمله في ثانية. من غير تسجيل ولا اشتراك.">
+<meta property="og:title" content="بروشور — إعلان وحدتك جاهز في ٣٠ ثانية">
+<meta property="og:description" content="بيانات الوحدة → إعلان عربي منسق + كارت صورة، جاهزين للنشر. مجاني بالكامل.">
+<meta name="theme-color" content="#0d5c4a">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230d5c4a'/%3E%3Cpath d='M18 46V18h13c6 0 10 3.6 10 9.2 0 5.6-4 9.3-10 9.3h-5.6V46z' fill='%23c8a24a'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#f4f2ee; --card:#ffffff; --ink:#11201b; --muted:#61706a; --line:#e4e0d8;
+  --brand:#0d5c4a; --brand-dark:#093f33; --brand-soft:#e7f1ed; --gold:#b9902f; --gold-soft:#fbf3df;
+  --radius:18px; --shadow:0 6px 24px rgba(17,32,27,.08);
+}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{
+  font-family:'Cairo',system-ui,-apple-system,'Segoe UI',Tahoma,sans-serif;
+  background:var(--bg); color:var(--ink); line-height:1.65;
+  -webkit-text-size-adjust:100%;
+}
+.wrap{max-width:760px;margin:0 auto;padding:0 16px 80px}
+a{color:var(--brand)}
+
+/* ---------- header ---------- */
+header.top{
+  position:sticky;top:0;z-index:20;background:rgba(244,242,238,.92);
+  backdrop-filter:saturate(140%) blur(8px);border-bottom:1px solid var(--line);
+}
+.top-in{max-width:760px;margin:0 auto;padding:10px 16px;display:flex;align-items:center;gap:10px}
+.logo{
+  width:38px;height:38px;border-radius:11px;background:var(--brand);color:var(--gold);
+  display:grid;place-items:center;font-weight:900;font-size:19px;flex:0 0 auto;
+  box-shadow:inset 0 0 0 1.5px rgba(200,162,74,.55);
+}
+.brand{font-weight:900;font-size:19px;letter-spacing:-.2px}
+.brand small{display:block;font-size:11.5px;font-weight:600;color:var(--muted);line-height:1.2}
+.top-spacer{flex:1}
+.top-badge{font-size:11px;font-weight:700;color:var(--brand);background:var(--brand-soft);border-radius:999px;padding:5px 10px;white-space:nowrap}
+
+/* ---------- hero ---------- */
+.hero{padding:22px 0 6px}
+.hero h1{font-size:26px;line-height:1.35;margin:0 0 10px;font-weight:900;letter-spacing:-.3px}
+.hero h1 span{color:var(--brand)}
+.hero p{margin:0 0 8px;color:var(--muted);font-size:15px}
+.hero ul{margin:10px 0 0;padding:0;list-style:none;display:grid;gap:7px}
+.hero li{font-size:14.5px;display:flex;gap:8px;align-items:flex-start}
+.hero li::before{content:"✓";color:var(--brand);font-weight:900;flex:0 0 auto}
+
+/* ---------- cards ---------- */
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:16px;margin:16px 0}
+.card h2{font-size:16px;margin:0 0 12px;display:flex;align-items:center;gap:8px}
+.card h2 .num{
+  width:24px;height:24px;border-radius:8px;background:var(--brand-soft);color:var(--brand);
+  display:grid;place-items:center;font-size:12.5px;font-weight:900;flex:0 0 auto;
+}
+
+/* ---------- form ---------- */
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.grid.one{grid-template-columns:1fr}
+.f{display:flex;flex-direction:column;gap:5px;min-width:0}
+.f.full{grid-column:1 / -1}
+label{font-size:12.5px;font-weight:700;color:var(--muted)}
+label .opt{font-weight:600;color:#9aa8a3;font-size:11px}
+input,select,textarea{
+  font-family:inherit;font-size:15px;color:var(--ink);background:#fbfaf7;
+  border:1px solid var(--line);border-radius:12px;padding:11px 12px;width:100%;
+  transition:border-color .15s, background .15s;
+}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--brand);background:#fff}
+textarea{resize:vertical;min-height:64px}
+.hint{font-size:11.5px;color:#93a09b;margin-top:2px}
+
+.chips{display:flex;flex-wrap:wrap;gap:7px;margin-top:2px}
+.chip{
+  font-size:12.5px;font-weight:600;border:1px solid var(--line);background:#fbfaf7;color:var(--muted);
+  border-radius:999px;padding:7px 11px;cursor:pointer;user-select:none;transition:.15s;
+}
+.chip input{display:none}
+.chip.on{background:var(--brand-soft);border-color:var(--brand);color:var(--brand)}
+
+.actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}
+button{font-family:inherit;cursor:pointer;border:none;border-radius:14px;font-weight:800;transition:.15s}
+.btn-main{
+  background:var(--brand);color:#fff;font-size:16px;padding:14px 22px;flex:1 1 220px;
+  box-shadow:0 6px 18px rgba(13,92,74,.25);
+}
+.btn-main:active{transform:translateY(1px)}
+.btn-ghost{background:#fff;color:var(--brand);border:1.5px solid var(--brand);font-size:14px;padding:12px 16px;flex:0 0 auto}
+.btn-gold{background:var(--gold);color:#fff;font-size:14px;padding:12px 16px;flex:0 0 auto}
+.btn-sm{background:#fff;border:1px solid var(--line);color:var(--muted);font-size:12.5px;padding:9px 12px;border-radius:11px;font-weight:700}
+
+/* ---------- summary ---------- */
+.sum{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:4px}
+.sum div{background:var(--gold-soft);border:1px solid #f0e2c2;border-radius:12px;padding:9px 11px}
+.sum span{display:block;font-size:11px;color:#8a7440;font-weight:700}
+.sum b{font-size:15px;font-weight:900;color:#6d5619;direction:ltr;display:block;text-align:right;unicode-bidi:plaintext}
+.sum div.wide{grid-column:1 / -1}
+
+/* ---------- results ---------- */
+#results{display:none}
+#results.on{display:block}
+.tabs{display:flex;gap:6px;overflow-x:auto;padding-bottom:4px;margin-bottom:12px;scrollbar-width:none}
+.tabs::-webkit-scrollbar{display:none}
+.tab{
+  flex:0 0 auto;font-size:13px;font-weight:700;padding:9px 14px;border-radius:999px;
+  background:#fff;border:1px solid var(--line);color:var(--muted);
+}
+.tab.on{background:var(--brand);border-color:var(--brand);color:#fff}
+.out{
+  background:#fbfaf7;border:1px solid var(--line);border-radius:14px;padding:14px;
+  font-size:14.5px;line-height:1.9;white-space:pre-wrap;word-wrap:break-word;
+  max-height:60vh;overflow:auto;
+}
+.out b{color:var(--brand-dark)}
+.toolbar{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+.toolbar button{flex:1 1 auto}
+.postwrap{margin-top:14px}
+.postwrap img{width:100%;border-radius:14px;border:1px solid var(--line);display:block}
+.toast{
+  position:fixed;bottom:22px;right:50%;transform:translate(50%,20px);opacity:0;pointer-events:none;
+  background:var(--ink);color:#fff;font-size:13.5px;font-weight:700;padding:11px 18px;border-radius:999px;
+  transition:.25s;z-index:60;
+}
+.toast.on{opacity:1;transform:translate(50%,0)}
+
+footer{text-align:center;color:#93a09b;font-size:12.5px;padding:26px 16px 10px}
+footer b{color:var(--brand)}
+@media(max-width:420px){
+  .grid{grid-template-columns:1fr 1fr}
+  .hero h1{font-size:23px}
+}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="top-in">
+    <div class="logo">ب</div>
+    <div class="brand">بروشور<small>إعلان وحدتك في ٣٠ ثانية</small></div>
+    <div class="top-spacer"></div>
+    <div class="top-badge">مجاني ١٠٠٪</div>
+  </div>
+</header>
+
+<div class="wrap">
+
+  <section class="hero">
+    <h1>بيانات الوحدة… وإعلان عربي <span>جاهز للنشر</span> في ٣٠ ثانية.</h1>
+    <p>مش محتاج تكتب بوست من الصفر كل مرة. دخّل أرقام الوحدة، وخد إعلان منسق بكلام بيعي حقيقي + كارت صورة تحمله وتنشره.</p>
+    <ul>
+      <li>منشور طويل لفيسبوك، ورسالة قصيرة لواتساب، ونص مختصر لأوليكس ودوبيزل.</li>
+      <li>الحسبة بتتحسب لوحدها: المقدم، الباقي، وقيمة القسط.</li>
+      <li>من غير تسجيل دخول، من غير اشتراك، ومن غير أي بيانات بتتسجل عندنا.</li>
+    </ul>
+  </section>
+
+  <form id="form" class="card" autocomplete="off">
+    <h2><span class="num">١</span> بيانات الوحدة</h2>
+    <div class="grid">
+      <div class="f">
+        <label for="type">نوع الوحدة</label>
+        <select id="type">
+          <option value="شقة">شقة</option>
+          <option value="فيلا">فيلا</option>
+          <option value="تاون هاوس">تاون هاوس</option>
+          <option value="دوبلكس">دوبلكس</option>
+          <option value="بنتهاوس">بنتهاوس</option>
+          <option value="شاليه">شاليه</option>
+          <option value="ستوديو">ستوديو</option>
+          <option value="مكتب">مكتب</option>
+          <option value="محل">محل</option>
+          <option value="أرض">أرض</option>
+        </select>
+      </div>
+      <div class="f">
+        <label for="area">المساحة (م²)</label>
+        <input id="area" type="number" inputmode="numeric" min="1" placeholder="مثال: ١٤٠">
+      </div>
+      <div class="f">
+        <label for="beds">غرف النوم</label>
+        <input id="beds" type="number" inputmode="numeric" min="0" placeholder="٣">
+      </div>
+      <div class="f">
+        <label for="baths">الحمامات</label>
+        <input id="baths" type="number" inputmode="numeric" min="0" placeholder="٢">
+      </div>
+      <div class="f">
+        <label for="floor">الدور</label>
+        <select id="floor">
+          <option value="">اختر</option>
+          <option value="أرضي">أرضي</option>
+          <option value="متكرر">متكرر</option>
+          <option value="أخير">أخير</option>
+          <option value="بدروم">بدروم</option>
+        </select>
+      </div>
+      <div class="f">
+        <label for="finish">التشطيب</label>
+        <select id="finish">
+          <option value="">اختر</option>
+          <option value="سوبر لوكس">سوبر لوكس</option>
+          <option value="متشطب">متشطب</option>
+          <option value="نصف تشطيب">نصف تشطيب</option>
+          <option value="على الطوب">على الطوب</option>
+        </select>
+      </div>
+      <div class="f full">
+        <label for="project">المشروع / الكومباوند <span class="opt">(لو موجود)</span></label>
+        <input id="project" type="text" placeholder="مثال: بالم هيلز">
+      </div>
+      <div class="f">
+        <label for="zone">المنطقة</label>
+        <input id="zone" type="text" placeholder="مثال: الإسكندرية الجديدة">
+      </div>
+      <div class="f">
+        <label for="city">المحافظة</label>
+        <input id="city" type="text" list="cities" placeholder="الإسكندرية">
+        <datalist id="cities">
+          <option>الإسكندرية</option><option>القاهرة</option><option>الجيزة</option>
+          <option>مطروح</option><option>البحر الأحمر</option><option>القليوبية</option>
+          <option>المنوفية</option><option>الدقهلية</option><option>الشرقية</option>
+          <option>أسيوط</option><option>الفيوم</option><option>بورسعيد</option>
+        </datalist>
+      </div>
+      <div class="f full">
+        <label for="delivery">تاريخ التسليم</label>
+        <input id="delivery" type="text" placeholder="فوري / يونيو ٢٠٢٧ / خلال سنة">
+      </div>
+    </div>
+
+    <h2 style="margin-top:18px"><span class="num">٢</span> السعر والتقسيط</h2>
+    <div class="grid">
+      <div class="f">
+        <label for="cash">السعر كاش (جنيه)</label>
+        <input id="cash" type="number" inputmode="numeric" min="0" step="1000" placeholder="4000000">
+      </div>
+      <div class="f">
+        <label for="inst">سعر التقسيط <span class="opt">(لو مختلف)</span></label>
+        <input id="inst" type="number" inputmode="numeric" min="0" step="1000" placeholder="نفس سعر الكاش">
+      </div>
+      <div class="f">
+        <label for="dp">المقدم %</label>
+        <input id="dp" type="number" inputmode="decimal" min="0" max="100" step="1" placeholder="10">
+      </div>
+      <div class="f">
+        <label for="years">مدة التقسيط (سنين)</label>
+        <input id="years" type="number" inputmode="numeric" min="0" max="20" step="1" placeholder="7">
+      </div>
+      <div class="f full">
+        <label for="freq">نظام الأقساط</label>
+        <select id="freq">
+          <option value="4">كل ٣ شهور (٤ أقساط في السنة)</option>
+          <option value="2">كل ٦ شهور (قسطان في السنة)</option>
+          <option value="1">قسط سنوي</option>
+          <option value="12">قسط شهري</option>
+        </select>
+      </div>
+    </div>
+
+    <h2 style="margin-top:18px"><span class="num">٣</span> المميزات والتفاصيل</h2>
+    <div class="chips" id="chips"></div>
+    <div class="grid one" style="margin-top:12px">
+      <div class="f">
+        <label for="extra">تفاصيل إضافية <span class="opt">(اختياري — سطر أو سطرين)</span></label>
+        <textarea id="extra" placeholder="مثال: على حديقة داخلية، وجراج خاص، والسعر شامل صيانة أول سنتين."></textarea>
+      </div>
+      <div class="f">
+        <label for="agent">اسمك أو اسم المكتب <span class="opt">(اختياري)</span></label>
+        <input id="agent" type="text" placeholder="مثال: أحمد — مكتب النخبة العقاري">
+      </div>
+      <div class="f">
+        <label for="phone">رقم الواتساب <span class="opt">(اختياري)</span></label>
+        <input id="phone" type="tel" inputmode="tel" placeholder="01000000000">
+      </div>
+    </div>
+
+    <div class="actions">
+      <button type="submit" class="btn-main">اعمل الإعلان</button>
+      <button type="button" class="btn-ghost" id="sample">املأ مثال</button>
+      <button type="button" class="btn-ghost" id="reset">مسح</button>
+    </div>
+    <div class="hint">كل حاجة بتتحسب في متصفحك. مفيش بيانات بتتبعت لأي سيرفر.</div>
+  </form>
+
+  <section id="results">
+    <div class="card">
+      <h2><span class="num">٤</span> الإعلان جاهز</h2>
+      <div class="sum" id="sum"></div>
+      <div class="tabs" id="tabs" style="margin-top:14px">
+        <button type="button" class="tab on" data-k="fb">منشور فيسبوك</button>
+        <button type="button" class="tab" data-k="wa">رسالة واتساب</button>
+        <button type="button" class="tab" data-k="short">نص مختصر</button>
+      </div>
+      <div class="out" id="out"></div>
+      <div class="toolbar">
+        <button type="button" class="btn-gold" id="copy">نسخ النص</button>
+        <button type="button" class="btn-ghost" id="again">صيغة تانية</button>
+        <button type="button" class="btn-ghost" id="waShare">إرسال على واتساب</button>
+      </div>
+      <div class="postwrap">
+        <div class="toolbar" style="margin-top:6px">
+          <button type="button" class="btn-main" id="posterBtn" style="font-size:15px;padding:12px 18px">تحميل كارت الصورة</button>
+        </div>
+        <img id="posterPreview" alt="كارت الإعلان" style="display:none">
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <b>بروشور</b> — أداة مجانية لوكلاء العقارات. كل الحسابات بتتم في متصفحك، ومفيش تسجيل ولا اشتراك.
+  </footer>
+</div>
+
+<div class="toast" id="toast"></div>
+<canvas id="canvas" width="1080" height="1350" style="display:none"></canvas>
+<script>
+/* ============================================================
+   بروشور — محرك توليد الإعلان
+   كل الحساب والتوليد بيحصل في المتصفح. مفيش أي API.
+   ============================================================ */
+
+const FEATURES = [
+  { id: 'garage',  label: 'جراج',              phrase: 'جراج خاص' },
+  { id: 'garden',  label: 'حديقة خاصة',        phrase: 'حديقة خاصة' },
+  { id: 'lift',    label: 'مصعد',              phrase: 'مصعد' },
+  { id: 'security',label: 'أمن ٢٤ ساعة',       phrase: 'أمن وحراسة ٢٤ ساعة' },
+  { id: 'view',    label: 'إطلالة مفتوحة',     phrase: 'إطلالة مفتوحة' },
+  { id: 'sea',     label: 'فيو بحر',           phrase: 'فيو على البحر' },
+  { id: 'club',    label: 'نادي ومسابح',       phrase: 'نادي ومسابح' },
+  { id: 'near',    label: 'قريب من الخدمات',   phrase: 'قريب من المدارس والخدمات' },
+  { id: 'ac',      label: 'تكييفات',           phrase: 'تكييفات مركبة' },
+  { id: 'kitchen', label: 'مطبخ أمريكي',       phrase: 'مطبخ أمريكي' },
+  { id: 'roof',    label: 'روف خاص',           phrase: 'روف خاص' },
+  { id: 'street',  label: 'على شارع رئيسي',    phrase: 'على شارع رئيسي' },
+  { id: 'compound',label: 'داخل كومباوند',     phrase: 'داخل كومباوند متكامل الخدمات' },
+  { id: 'ready',   label: 'جاهزة للسكن',       phrase: 'جاهزة للسكن فورًا' }
+];
+
+const FREQ_WORD = { '1': 'سنة', '2': '٦ شهور', '4': '٣ شهور', '12': 'شهر' };
+
+const DIGIT_MAP = { '٠':'0','١':'1','٢':'2','٣':'3','٤':'4','٥':'5','٦':'6','٧':'7','٨':'8','٩':'9','٫':'.',',':'.' };
+
+function toEnDigits(s) {
+  return String(s == null ? '' : s).replace(/[٠-٩٫,]/g, ch => DIGIT_MAP[ch] || ch);
+}
+function num(v) {
+  const n = parseFloat(toEnDigits(v).replace(/[^\d.]/g, ''));
+  return isFinite(n) ? n : 0;
+}
+function money(n) {
+  if (!isFinite(n) || n <= 0) return '0';
+  return Math.round(n).toLocaleString('en-US');
+}
+function hash32(seed, salt) {
+  let x = (Math.imul(seed | 0, 374761393) + Math.imul(salt | 0, 668265263)) | 0;
+  x = Math.imul(x ^ (x >>> 13), 1274126177) | 0;
+  return (x ^ (x >>> 16)) >>> 0;
+}
+function pick(arr, seed, salt) {
+  if (!arr.length) return '';
+  return arr[hash32(seed, salt) % arr.length];
+}
+function clean(s) { return String(s == null ? '' : s).trim(); }
+
+/* ---------- قراءة الفورم ---------- */
+function readForm() {
+  const val = id => clean(document.getElementById(id).value);
+  const features = FEATURES.filter(f => {
+    const el = document.getElementById('chip-' + f.id);
+    return el && el.checked;
+  }).map(f => f.phrase);
+
+  const u = {
+    type: val('type') || 'شقة',
+    area: num(val('area')),
+    beds: num(val('beds')),
+    baths: num(val('baths')),
+    floor: val('floor'),
+    finish: val('finish'),
+    project: val('project'),
+    zone: val('zone'),
+    city: val('city'),
+    delivery: val('delivery'),
+    cash: num(val('cash')),
+    inst: num(val('inst')),
+    dpPct: num(val('dp')),
+    years: num(val('years')),
+    freq: val('freq') || '4',
+    features,
+    extra: val('extra'),
+    agent: val('agent'),
+    phone: toEnDigits(val('phone')).replace(/[^\d+]/g, '')
+  };
+  return u;
+}
+
+/* ---------- الحسبة ---------- */
+function compute(u) {
+  const c = {};
+  const instTotal = u.inst > 0 ? u.inst : u.cash;
+  c.instTotal = instTotal;
+  c.hasPlan = u.years > 0 && u.dpPct > 0 && instTotal > 0;
+  c.dpAmount = c.hasPlan ? instTotal * (Math.min(u.dpPct, 100) / 100) : 0;
+  c.remaining = c.hasPlan ? instTotal - c.dpAmount : 0;
+  const perYear = Math.max(1, num(u.freq));
+  c.count = c.hasPlan ? Math.max(1, Math.round(u.years * perYear)) : 0;
+  c.perInst = c.count ? c.remaining / c.count : 0;
+  c.perMonth = c.hasPlan ? c.remaining / (u.years * 12) : 0;
+  c.dpPct = u.dpPct;
+  c.perMeter = u.area > 0 && u.cash > 0 ? u.cash / u.area : 0;
+  c.instPremium = u.inst > u.cash && u.cash > 0 ? u.inst - u.cash : 0;
+  return c;
+}
+
+/* ---------- بناء أجزاء النص ---------- */
+function placeOf(u) {
+  const bits = [];
+  if (u.project) bits.push(u.project);
+  if (u.zone) bits.push(u.zone);
+  if (u.city) bits.push(u.city);
+  return bits.join('، ');
+}
+function whereShort(u) {
+  if (u.project) return u.project;
+  if (u.zone) return u.zone;
+  if (u.city) return u.city;
+  return 'الموقع';
+}
+function unitShort(u) {
+  return u.type + (u.area ? ' ' + u.area + ' م²' : '');
+}
+function unitTitle(u) {
+  let t = u.type;
+  if (u.area) t += ' ' + u.area + ' م²';
+  if (u.project) t += ' في ' + u.project;
+  return t;
+}
+
+function hooks(u, c, seed) {
+  const w = whereShort(u);
+  const extraBit = u.delivery ? ' واستلام ' + u.delivery : '';
+  const list = [
+    'عرض جديد في ' + w + ' — ' + unitShort(u) + '.',
+    'لو بتدوّر على ' + u.type + ' في ' + (u.zone || u.city || w) + '، العرض ده يستاهل تشوفه.',
+    unitShort(u) + '… والسعر لسه في المتناول.',
+    'متاح دلوقتي في ' + w + ': ' + u.type + (u.area ? ' بمساحة ' + u.area + ' م²' : '') + '.',
+    'فرصة في ' + w + ': ' + unitShort(u) + (u.beds ? '، ' + u.beds + ' غرف' : '') + extraBit + '.',
+    'في ' + w + (u.finish ? '… ' + u.finish : '') + (u.delivery ? '، واستلام ' + u.delivery : '') + '.',
+    'وحدتك الجديدة في ' + w + ' موجودة دلوقتي: ' + unitShort(u) + '.',
+    'قبل ما تدور كتير… العرض ده في ' + w + ': ' + unitShort(u) + '.'
+  ];
+  return pick(list, seed, 1);
+}
+
+function factsLines(u, c) {
+  const L = [];
+  if (u.area) L.push('📐 المساحة: ' + u.area + ' م²');
+  if (u.beds) L.push('🛏 غرف النوم: ' + u.beds);
+  if (u.baths) L.push('🚿 الحمامات: ' + u.baths);
+  if (u.floor) L.push('🏢 الدور: ' + u.floor);
+  if (u.finish) L.push('✨ التشطيب: ' + u.finish);
+  if (u.project || u.zone || u.city) L.push('📍 الموقع: ' + placeOf(u));
+  if (u.delivery) L.push('🔑 الاستلام: ' + u.delivery);
+  return L;
+}
+
+function moneyLines(u, c) {
+  const L = [];
+  if (u.cash) L.push('💰 السعر كاش: ' + money(u.cash) + ' جنيه');
+  if (u.inst > 0 && u.inst !== u.cash) L.push('أو ' + money(u.inst) + ' جنيه بالتقسيط');
+  if (c.hasPlan) {
+    L.push('المقدم: ' + money(c.dpAmount) + ' جنيه (' + trimPct(c.dpPct) + '%)');
+    L.push('الباقي: ' + money(c.remaining) + ' جنيه على ' + u.years + ' سنين');
+    L.push('القسط: ' + money(c.perInst) + ' جنيه كل ' + (FREQ_WORD[u.freq] || '٣ شهور') + ' — يعني ' + money(c.perMonth) + ' جنيه في الشهر بالمتوسط');
+  }
+  return L;
+}
+function trimPct(p) {
+  const n = Math.round(p * 10) / 10;
+  return String(n).replace(/\.0$/, '');
+}
+
+function featuresSentence(u, c, seed) {
+  if (!u.features.length) return '';
+  const intros = ['من أهم مميزاتها:', 'الوحدة فيها كمان:', 'ميزات تستاهل الذكر:'];
+  return pick(intros, seed, 2) + '\n' + u.features.map(f => '• ' + f).join('\n');
+}
+
+function ctaLines(u, c, seed) {
+  const L = [];
+  if (u.phone) {
+    const opts = [
+      'للجدية والاستفسار: ' + u.phone,
+      'كلمني أو ابعت واتساب على: ' + u.phone,
+      'لمعاينة الوحدة: ' + u.phone
+    ];
+    L.push(pick(opts, seed, 3));
+  } else {
+    L.push(pick(['للجدية والاستفسار، ابعتلي رسالة وأنا أرد عليك بالتفاصيل.', 'لو الوحدة مناسبة ليك، كلمني ونحدد معاينة.'], seed, 4));
+  }
+  if (u.agent) L.push(u.agent);
+  return L.join('\n');
+}
+
+function hashtags(u) {
+  const tags = ['#عقارات_مصر', '#عقارات'];
+  const typeTag = { 'شقة':'#شقق_للبيع', 'فيلا':'#فلل_للبيع', 'شاليه':'#شاليهات', 'مكتب':'#مكاتب_للإيجار', 'محل':'#محلات_للبيع', 'أرض':'#أراضي_للبيع', 'تاون هاوس':'#تاون_هاوس', 'دوبلكس':'#دوبلكس', 'بنتهاوس':'#بنتهاوس', 'ستوديو':'#ستوديو' };
+  if (typeTag[u.type]) tags.push(typeTag[u.type]);
+  if (u.city) tags.push('#' + u.city.replace(/\s+/g, '_'));
+  if (u.zone) tags.push('#' + u.zone.replace(/\s+/g, '_'));
+  if (u.project) tags.push('#' + u.project.replace(/\s+/g, '_'));
+  return tags.join(' ');
+}
+
+/* ---------- منشور فيسبوك ---------- */
+function buildFB(u, c, seed) {
+  const blocks = [];
+  blocks.push(hooks(u, c, seed));
+  const facts = factsLines(u, c);
+  if (facts.length) blocks.push(facts.join('\n'));
+
+  if (u.extra) blocks.push(u.extra);
+
+  const fs = featuresSentence(u, c, seed);
+  if (fs) blocks.push(fs);
+
+  const ml = moneyLines(u, c);
+  if (ml.length) blocks.push('التفاصيل المالية ونظام السداد:\n' + ml.join('\n'));
+
+  if (c.hasPlan && c.instPremium > 0) {
+    blocks.push('فرق التقسيط عن الكاش: ' + money(c.instPremium) + ' جنيه على ' + u.years + ' سنين.');
+  }
+
+  blocks.push(ctaLines(u, c, seed));
+  blocks.push(hashtags(u));
+  return blocks.filter(Boolean).join('\n\n');
+}
+
+/* ---------- رسالة واتساب ---------- */
+function buildWA(u, c, seed) {
+  const L = [];
+  L.push('*' + unitTitle(u) + '*');
+  if (u.zone || u.city) L.push('📍 ' + [u.zone, u.city].filter(Boolean).join('، '));
+  const facts = [];
+  if (u.beds) facts.push(u.beds + ' غرف');
+  if (u.baths) facts.push(u.baths + ' حمام');
+  if (u.area) facts.push(u.area + ' م²');
+  if (u.floor) facts.push('دور ' + u.floor);
+  if (u.finish) facts.push(u.finish);
+  if (facts.length) L.push('• ' + facts.join(' • '));
+  if (u.delivery) L.push('🔑 الاستلام: ' + u.delivery);
+  if (u.cash) L.push('💰 كاش: ' + money(u.cash) + ' جنيه');
+  if (c.hasPlan) L.push('📄 مقدم ' + money(c.dpAmount) + ' (' + trimPct(c.dpPct) + '%) والباقي على ' + u.years + ' سنين — قسط ' + money(c.perInst) + ' جنيه كل ' + (FREQ_WORD[u.freq] || '٣ شهور'));
+  if (u.features.length) L.push('✅ ' + u.features.slice(0, 5).join(' • '));
+  if (u.extra) L.push(u.extra);
+  L.push('');
+  L.push(u.phone ? 'للتواصل: ' + u.phone : 'للتواصل: رد على الرسالة دي');
+  if (u.agent) L.push(u.agent);
+  return L.join('\n');
+}
+
+/* ---------- نص مختصر (أوليكس / دوبيزل) ---------- */
+function buildShort(u, c, seed) {
+  const L = [];
+  L.push(unitTitle(u) + (u.zone ? ' — ' + u.zone : ''));
+  const facts = [];
+  if (u.beds) facts.push(u.beds + ' غرف نوم');
+  if (u.baths) facts.push(u.baths + ' حمام');
+  if (u.area) facts.push(u.area + ' م²');
+  if (u.floor) facts.push('دور ' + u.floor);
+  if (u.finish) facts.push(u.finish);
+  if (facts.length) L.push('• ' + facts.join(' • '));
+  if (u.features.length) L.push('• ' + u.features.join(' • '));
+  if (u.delivery) L.push('• الاستلام: ' + u.delivery);
+  if (u.cash) L.push('• السعر كاش: ' + money(u.cash) + ' جنيه');
+  if (c.hasPlan) L.push('• تقسيط: مقدم ' + money(c.dpAmount) + ' (' + trimPct(c.dpPct) + '%) — الباقي ' + money(c.remaining) + ' على ' + u.years + ' سنين — القسط ' + money(c.perInst) + ' جنيه كل ' + (FREQ_WORD[u.freq] || '٣ شهور'));
+  if (u.extra) L.push('• ' + u.extra);
+  if (u.phone) L.push('• للتواصل: ' + u.phone);
+  if (u.agent) L.push(u.agent);
+  return L.join('\n');
+}
+
+function generate(u, seed) {
+  const c = compute(u);
+  return { c, fb: buildFB(u, c, seed), wa: buildWA(u, c, seed), short: buildShort(u, c, seed) };
+}
+
+</script>
+<script>
+/* ============================================================
+   بروشور — الواجهة: التوليد، النسخ، الكارت، التحميل
+   ============================================================ */
+
+(function () {
+  const $ = id => document.getElementById(id);
+  const form = $('form');
+  const results = $('results');
+  const outEl = $('out');
+  const sumEl = $('sum');
+  const tabs = Array.from(document.querySelectorAll('.tab'));
+  const canvas = $('canvas');
+
+  let seed = 7;
+  let tab = 'fb';
+  let last = null;
+
+  /* ---------- المميزات ---------- */
+  const chips = $('chips');
+  FEATURES.forEach(f => {
+    const lab = document.createElement('label');
+    lab.className = 'chip';
+    lab.innerHTML = '<input type="checkbox" id="chip-' + f.id + '">' + f.label;
+    const box = lab.querySelector('input');
+    box.addEventListener('change', () => {
+      lab.classList.toggle('on', box.checked);
+      liveUpdate();
+    });
+    chips.appendChild(lab);
+  });
+
+  /* ---------- توست ---------- */
+  let toastT;
+  function toast(msg) {
+    const t = $('toast');
+    t.textContent = msg;
+    t.classList.add('on');
+    clearTimeout(toastT);
+    toastT = setTimeout(() => t.classList.remove('on'), 2200);
+  }
+
+  /* ---------- الحساب والملخص ---------- */
+  function summary(u, c) {
+    const rows = [];
+    if (c.hasPlan) {
+      rows.push(['المقدم', money(c.dpAmount) + ' جنيه (' + trimPct(c.dpPct) + '%)']);
+      rows.push(['الباقي', money(c.remaining) + ' جنيه']);
+      rows.push(['القسط', money(c.perInst) + ' جنيه / ' + (FREQ_WORD[u.freq] || '٣ شهور')]);
+      rows.push(['المتوسط الشهري', money(c.perMonth) + ' جنيه']);
+    }
+    if (c.perMeter) rows.push(['سعر المتر كاش', money(c.perMeter) + ' جنيه']);
+    if (c.instPremium) rows.push(['فرق التقسيط', money(c.instPremium) + ' جنيه']);
+    if (u.years && c.hasPlan) rows.push(['عدد الأقساط', c.count + ' قسط']);
+    sumEl.innerHTML = rows.map(r =>
+      '<div><span>' + r[0] + '</span><b>' + r[1] + '</b></div>'
+    ).join('');
+    sumEl.style.display = rows.length ? 'grid' : 'none';
+  }
+
+  /* ---------- التوليد ---------- */
+  function render() {
+    const u = readForm();
+    if (!u.area || !u.cash) {
+      toast('محتاج المساحة والسعر كاش على الأقل');
+      return false;
+    }
+    last = { u, g: generate(u, seed) };
+    summary(u, last.g.c);
+    outEl.textContent = last.g[tab];
+    return true;
+  }
+
+  function liveUpdate() {
+    if (!results.classList.contains('on')) return;
+    render();
+  }
+
+  form.addEventListener('submit', e => {
+    e.preventDefault();
+    if (!render()) return;
+    results.classList.add('on');
+    results.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  });
+
+  Array.from(form.querySelectorAll('input,select,textarea')).forEach(el => {
+    el.addEventListener('input', liveUpdate);
+    el.addEventListener('change', liveUpdate);
+  });
+
+  /* ---------- التابات ---------- */
+  tabs.forEach(t => t.addEventListener('click', () => {
+    tabs.forEach(x => x.classList.remove('on'));
+    t.classList.add('on');
+    tab = t.dataset.k;
+    if (last) outEl.textContent = last.g[tab];
+  }));
+
+  /* ---------- نسخ ---------- */
+  $('copy').addEventListener('click', async () => {
+    const text = outEl.textContent || '';
+    try {
+      await navigator.clipboard.writeText(text);
+      toast('اتنسخ ✅');
+    } catch (err) {
+      const ta = document.createElement('textarea');
+      ta.value = text;
+      document.body.appendChild(ta);
+      ta.select();
+      try { document.execCommand('copy'); toast('اتنسخ ✅'); }
+      catch (e2) { toast('مقدرتش أنسخ، حدد النص وانسخه بإيدك'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* ---------- صيغة تانية ---------- */
+  $('again').addEventListener('click', () => {
+    seed = (seed * 7 + 13) % 9973;
+    if (render()) toast('صيغة جديدة جاهزة');
+  });
+
+  /* ---------- مشاركة واتساب ---------- */
+  $('waShare').addEventListener('click', async () => {
+    const text = (last ? last.g.wa : outEl.textContent) || '';
+    if (navigator.share) {
+      try { await navigator.share({ text }); return; } catch (e) { /* المستخدم قفل */ }
+    }
+    window.open('https://wa.me/?text=' + encodeURIComponent(text), '_blank');
+  });
+
+  /* ---------- مثال ---------- */
+  $('sample').addEventListener('click', () => {
+    const set = (id, v) => { const el = $(id); if (el) el.value = v; };
+    set('type', 'شقة'); set('area', '140'); set('beds', '3'); set('baths', '2');
+    set('floor', 'متكرر'); set('finish', 'سوبر لوكس');
+    set('project', 'بالم هيلز'); set('zone', 'الإسكندرية الجديدة'); set('city', 'الإسكندرية');
+    set('delivery', 'يونيو ٢٠٢٧');
+    set('cash', '4200000'); set('inst', '4900000'); set('dp', '10'); set('years', '7'); set('freq', '4');
+    set('extra', 'على حديقة داخلية، وجراج خاص، والسعر شامل صيانة أول سنتين.');
+    set('agent', 'مكتب النخبة العقاري');
+    ['garage', 'lift', 'security', 'view'].forEach(id => {
+      const box = $('chip-' + id);
+      if (box) { box.checked = true; box.closest('.chip').classList.add('on'); }
+    });
+    toast('مثال متعبّي — دوس «اعمل الإعلان»');
+    $('form').scrollIntoView({ behavior: 'smooth', block: 'start' });
+  });
+
+  /* ---------- مسح ---------- */
+  $('reset').addEventListener('click', () => {
+    form.reset();
+    Array.from(document.querySelectorAll('.chip')).forEach(c => c.classList.remove('on'));
+    results.classList.remove('on');
+    $('posterPreview').style.display = 'none';
+    last = null;
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+
+  /* ============================================================
+     كارت الصورة (1080×1350)
+     ============================================================ */
+  function wrapLines(ctx, text, maxWidth) {
+    const words = String(text).split(/\s+/).filter(Boolean);
+    const lines = [];
+    let line = '';
+    for (const w of words) {
+      const test = line ? line + ' ' + w : w;
+      if (ctx.measureText(test).width > maxWidth && line) {
+        lines.push(line);
+        line = w;
+      } else {
+        line = test;
+      }
+    }
+    if (line) lines.push(line);
+    return lines;
+  }
+
+  function roundRect(ctx, x, y, w, h, r) {
+    ctx.beginPath();
+    ctx.moveTo(x + r, y);
+    ctx.arcTo(x + w, y, x + w, y + h, r);
+    ctx.arcTo(x + w, y + h, x, y + h, r);
+    ctx.arcTo(x, y + h, x, y, r);
+    ctx.arcTo(x, y, x + w, y, r);
+    ctx.closePath();
+  }
+
+  function drawPoster(u, c) {
+    const W = 1080, H = 1350;
+    const ctx = canvas.getContext('2d');
+    ctx.setTransform(1, 0, 0, 1, 0, 0);
+    ctx.clearRect(0, 0, W, H);
+
+    // خلفية
+    const bg = ctx.createLinearGradient(0, 0, W, H);
+    bg.addColorStop(0, '#0b3d31');
+    bg.addColorStop(0.55, '#0d5c4a');
+    bg.addColorStop(1, '#0a4739');
+    ctx.fillStyle = bg;
+    ctx.fillRect(0, 0, W, H);
+
+    // دوائر زخرفية
+    ctx.save();
+    ctx.globalAlpha = 0.10;
+    ctx.strokeStyle = '#c8a24a';
+    ctx.lineWidth = 3;
+    for (let i = 0; i < 4; i++) {
+      ctx.beginPath();
+      ctx.arc(W - 120, -40, 320 + i * 90, 0, Math.PI * 2);
+      ctx.stroke();
+    }
+    ctx.restore();
+
+    ctx.direction = 'rtl';
+    ctx.textAlign = 'right';
+    const M = 72; // هامش
+    const innerW = W - M * 2;
+
+    // شعار
+    ctx.fillStyle = '#c8a24a';
+    roundRect(ctx, W - M - 74, 64, 74, 74, 20);
+    ctx.fill();
+    ctx.fillStyle = '#0b3d31';
+    ctx.font = '900 44px Cairo, sans-serif';
+    ctx.textAlign = 'center';
+    ctx.fillText('ب', W - M - 37, 118);
+    ctx.textAlign = 'right';
+
+    ctx.fillStyle = 'rgba(255,255,255,.62)';
+    ctx.font = '700 30px Cairo, sans-serif';
+    ctx.fillText('بروشور', W - M - 92, 112);
+
+    if (u.agent) {
+      ctx.textAlign = 'left';
+      ctx.fillStyle = 'rgba(255,255,255,.75)';
+      ctx.font = '600 28px Cairo, sans-serif';
+      const al = wrapLines(ctx, u.agent, 380).slice(0, 2);
+      al.forEach((l, i) => ctx.fillText(l, M, 100 + i * 36));
+      ctx.textAlign = 'right';
+    }
+
+    // سطر ذهبي
+    ctx.fillStyle = '#c8a24a';
+    ctx.fillRect(M, 176, innerW, 4);
+
+    // العنوان
+    let y = 260;
+    ctx.fillStyle = '#ffffff';
+    ctx.font = '900 78px Cairo, sans-serif';
+    const title = u.type + (u.area ? ' ' + u.area + ' م²' : '');
+    const tl = wrapLines(ctx, title, innerW).slice(0, 2);
+    tl.forEach(l => { ctx.fillText(l, W - M, y); y += 88; });
+
+    // الموقع
+    const place = placeOf(u);
+    if (place) {
+      ctx.fillStyle = '#e8c979';
+      ctx.font = '700 40px Cairo, sans-serif';
+      const pl = wrapLines(ctx, place, innerW).slice(0, 2);
+      pl.forEach(l => { ctx.fillText(l, W - M, y + 6); y += 52; });
+    }
+
+    // كروت الحقائق
+    y += 26;
+    const facts = [];
+    if (u.beds) facts.push(['غرف', String(u.beds)]);
+    if (u.baths) facts.push(['حمام', String(u.baths)]);
+    if (u.floor) facts.push(['الدور', u.floor]);
+    if (u.finish) facts.push(['التشطيب', u.finish]);
+    if (u.delivery) facts.push(['الاستلام', u.delivery]);
+    if (u.features.length) facts.push(['ميزة', u.features[0]]);
+
+    if (facts.length) {
+      const perRow = Math.min(3, facts.length);
+      const gap = 16;
+      const cw = (innerW - gap * (perRow - 1)) / perRow;
+      const ch = 128;
+      facts.slice(0, 6).forEach((f, i) => {
+        const row = Math.floor(i / perRow);
+        const col = i % perRow;
+        const x = W - M - cw - col * (cw + gap);
+        const yy = y + row * (ch + gap);
+        ctx.fillStyle = 'rgba(255,255,255,.08)';
+        roundRect(ctx, x, yy, cw, ch, 22);
+        ctx.fill();
+        ctx.strokeStyle = 'rgba(200,162,74,.35)';
+        ctx.lineWidth = 2;
+        roundRect(ctx, x, yy, cw, ch, 22);
+        ctx.stroke();
+
+        ctx.fillStyle = 'rgba(255,255,255,.55)';
+        ctx.font = '600 26px Cairo, sans-serif';
+        ctx.fillText(f[0], x + cw - 22, yy + 48);
+
+        ctx.fillStyle = '#ffffff';
+        ctx.font = '900 40px Cairo, sans-serif';
+        const vl = wrapLines(ctx, f[1], cw - 44).slice(0, 1);
+        ctx.fillText(vl[0] || '', x + cw - 22, yy + 100);
+      });
+      const rows = Math.ceil(Math.min(6, facts.length) / perRow);
+      y += rows * (ch + gap) + 14;
+    }
+
+    // بلوك السعر
+    const priceTop = Math.max(y, 700);
+    ctx.fillStyle = 'rgba(0,0,0,.22)';
+    roundRect(ctx, M, priceTop, innerW, 300, 28);
+    ctx.fill();
+    ctx.strokeStyle = 'rgba(200,162,74,.45)';
+    ctx.lineWidth = 2;
+    roundRect(ctx, M, priceTop, innerW, 300, 28);
+    ctx.stroke();
+
+    let py = priceTop + 66;
+    if (u.cash) {
+      ctx.fillStyle = 'rgba(255,255,255,.6)';
+      ctx.font = '600 30px Cairo, sans-serif';
+      ctx.fillText('السعر كاش', W - M - 34, py);
+      ctx.fillStyle = '#e8c979';
+      ctx.font = '900 68px Cairo, sans-serif';
+      ctx.fillText(money(u.cash) + ' جنيه', W - M - 34, py + 78);
+      py += 118;
+    }
+    if (c.hasPlan) {
+      ctx.fillStyle = '#ffffff';
+      ctx.font = '700 34px Cairo, sans-serif';
+      const line2 = 'مقدم ' + money(c.dpAmount) + ' (' + trimPct(c.dpPct) + '%)  •  ' +
+        'قسط ' + money(c.perInst) + ' كل ' + (FREQ_WORD[u.freq] || '٣ شهور');
+      const l2 = wrapLines(ctx, line2, innerW - 68).slice(0, 2);
+      l2.forEach(l => { ctx.fillText(l, W - M - 34, py + 16); py += 46; });
+    }
+
+    // مميزات
+    if (u.features.length) {
+      ctx.fillStyle = 'rgba(255,255,255,.72)';
+      ctx.font = '600 30px Cairo, sans-serif';
+      const feat = u.features.slice(0, 5).join(' • ');
+      const fl = wrapLines(ctx, feat, innerW).slice(0, 2);
+      fl.forEach((l, i) => ctx.fillText(l, W - M, priceTop + 380 + i * 42));
+    }
+
+    // الفوتر
+    ctx.fillStyle = '#c8a24a';
+    ctx.fillRect(M, H - 190, innerW, 3);
+    ctx.fillStyle = '#ffffff';
+    ctx.font = '900 46px Cairo, sans-serif';
+    if (u.phone) {
+      ctx.direction = 'ltr';
+      ctx.textAlign = 'right';
+      ctx.fillText(u.phone, W - M, H - 108);
+      ctx.direction = 'rtl';
+    } else {
+      ctx.fillText('للتفاصيل والاستفسار', W - M, H - 108);
+    }
+    ctx.fillStyle = 'rgba(255,255,255,.45)';
+    ctx.font = '600 26px Cairo, sans-serif';
+    ctx.fillText('كارت جاهز للنشر — بروشور', W - M, H - 58);
+  }
+
+  async function makePoster() {
+    if (!last) return;
+    try {
+      if (document.fonts && document.fonts.load) {
+        await Promise.all([
+          document.fonts.load('900 78px Cairo'),
+          document.fonts.load('700 40px Cairo'),
+          document.fonts.load('600 30px Cairo')
+        ]);
+      }
+    } catch (e) { /* الخط مش متاح — هيستخدم البديل */ }
+    drawPoster(last.u, last.g.c);
+    const img = $('posterPreview');
+    img.src = canvas.toDataURL('image/png');
+    img.style.display = 'block';
+    return canvas;
+  }
+
+  $('posterBtn').addEventListener('click', async () => {
+    if (!last) return;
+    toast('بجهز الكارت…');
+    await makePoster();
+    canvas.toBlob(blob => {
+      if (!blob) { toast('حصلت مشكلة في التحميل'); return; }
+      const a = document.createElement('a');
+      const name = 'بروشور-' + last.u.type + (last.u.area ? '-' + last.u.area + 'م' : '') + '.png';
+      a.href = URL.createObjectURL(blob);
+      a.download = name;
+      document.body.appendChild(a);
+      a.click();
+      setTimeout(() => { URL.revokeObjectURL(a.href); a.remove(); }, 3000);
+      toast('الكارت اتحمل ✅');
+    }, 'image/png');
+  });
+
+  // عرض الكارت تلقائيًا بعد التوليد (بعد أول ضغطة)
+  const origRender = render;
+  render = function () {
+    const ok = origRender();
+    if (ok) {
+      const img = $('posterPreview');
+      if (img.style.display === 'block') makePoster();
+    }
+    return ok;
+  };
+})();
+
+</script>
+</body>
+</html>
